@@ -1,0 +1,92 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "prod",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/prod.dart",
+            "args": [
+                "--flavor",
+                "prod"
+            ]
+        },
+        {
+            "name": "prod ios",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/prod.dart",
+        },
+        {
+            "name": "dev",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/dev.dart",
+            "args": [
+                "--flavor",
+                "dev"
+            ]
+        },
+        {
+            "name": "stage",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/stage.dart",
+            "args": [
+                "--flavor",
+                "sandbox"
+            ]
+        },
+        {
+            "name": "dev ios",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/dev.dart",
+        },
+        {
+            "name": "sandbox",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/sandbox.dart",
+            "args": [
+                "--flavor",
+                "sandbox"
+            ]
+        },
+        {
+            "name": "ziippy",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/ziippy.dart",
+            "args": [
+                "--flavor",
+                "ziippy"
+            ]
+        },
+        {
+            "name": "utsavkart",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/utsavkart.dart",
+            "args": [
+                "--flavor",
+                "utsavkart"
+            ]
+        },
+        {
+            "name": "ordrio_admin (profile mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "ordrio_admin (release mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}

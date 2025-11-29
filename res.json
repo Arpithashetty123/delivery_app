@@ -1,0 +1,9 @@
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2NjcyNmNiNWZiYjIxMGUxOWQ0NDMzMGUiLCJpYXQiOjE3MTg3NzUwMzAsImV4cCI6MTc1MDMzMjYzMH0.yr2QtPB-3ea_-KX-TxmTxpqFRavpml_CH5HLRlJMhuE",
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2NjcyNmNiNWZiYjIxMGUxOWQ0NDMzMGUiLCJpYXQiOjE3MTg3NzUwMzAsImV4cCI6MTc1MDMzMjYzMH0.A6MsCi7Lx8zS_5wM-iKkkfjtPwWz9ZVppfa8kBonA_A",
+    "user": {
+          "_id": "66726cb5fbb210e19d44330e",
+          "verified": true,
+          "email": "shiv2.6@yopmail.com"
+    }
+}

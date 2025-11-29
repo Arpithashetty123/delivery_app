@@ -1,0 +1,14 @@
+targets:
+  $default:
+    builders:
+
+  # global:
+  #   output_dir: "lib/generated"
+      # freezed:
+      #   options:
+      # json_serializable:
+      #   options:
+
+        # generate_for:
+        #   - lib/domain**/*.dart   
+
